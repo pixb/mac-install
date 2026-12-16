@@ -208,7 +208,9 @@ ln -sfn "$LF_SRC" "${HOME}/.config/lf"
 # helper scripts are managed by the `local` stow package (./local/.local/bin)
 cd "$SCRIPT_DIR"
 
-npm install -g --allow-scripts=opencode-ai opencode-ai || true
+# opencode CLI 已迁到 scoped 包 @opencode/cli (v2)，旧的 opencode-ai 停留在 v1，
+# npm 12 需显式 allow-scripts 才会运行 @opencode/cli 的 postinstall(下载/链接平台二进制)
+npm install -g --allow-scripts=@opencode/cli @opencode/cli || true
 
 # === pi agent ===
 npm install -g --ignore-scripts @earendil-works/pi-coding-agent || true
