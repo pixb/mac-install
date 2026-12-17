@@ -151,3 +151,5 @@ if [ -d ${HOME}/dev/env ]; then
 fi
 
 export ANET_HUB_TOKEN="atok_820179a164ca41ccbc3ba21f770e9600"
+export WORKBUDDY_API_KEY="sk-a2a-d0782b9fc5798a3264340869cdd9c892"
+export TRAE_API_KEY="sk-a2a-baca7c5986dada848fafd4c431b3c3b4"
